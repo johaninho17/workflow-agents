@@ -1,0 +1,4 @@
+Starting background process...[INFO] 2025-08-25 20:26:59.058 PM -- Using InMemoryTaskStore
+[INFO] 2025-08-25 20:26:59.124 PM -- [CoreAgent] Agent Server started on http://localhost:40725
+[INFO] 2025-08-25 20:26:59.125 PM -- [CoreAgent] Agent Card: http://localhost:40725/.well-known/agent.json
+[INFO] 2025-08-25 20:26:59.125 PM -- [CoreAgent] Press Ctrl+C to stop the server

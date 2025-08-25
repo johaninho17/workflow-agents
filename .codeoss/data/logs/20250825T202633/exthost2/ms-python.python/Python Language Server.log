@@ -1,0 +1,16 @@
+2025-08-25 20:30:11.970 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "4"
+
+2025-08-25 20:30:52.005 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "12"
+
+2025-08-25 20:30:52.008 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "13"
+
+2025-08-25 21:06:28.788 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "56"
+
+2025-08-25 21:06:29.602 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "59"
+
+2025-08-25 21:06:29.627 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "58"
+
+2025-08-25 21:06:29.722 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "61"
+
+2025-08-25 21:06:29.723 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "60"
+

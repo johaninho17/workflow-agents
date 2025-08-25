@@ -1,0 +1,73 @@
+2025-08-25 20:26:47.106 [info] [main] Log level: Info
+2025-08-25 20:26:47.106 [info] [main] Validating found git in: "git"
+2025-08-25 20:26:47.106 [info] [main] Using git "2.43.0" from "git"
+2025-08-25 20:26:47.106 [info] [Model][doInitialScan] Initial repository scan started
+2025-08-25 20:26:47.106 [info] > git rev-parse --show-toplevel [3871ms]
+2025-08-25 20:26:47.106 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:26:47.112 [info] > git rev-parse --show-toplevel [16ms]
+2025-08-25 20:26:47.112 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:26:51.603 [info] > git rev-parse --show-toplevel [4460ms]
+2025-08-25 20:26:51.603 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:26:52.127 [info] > git rev-parse --show-toplevel [506ms]
+2025-08-25 20:26:52.128 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:26:52.151 [info] > git rev-parse --show-toplevel [10ms]
+2025-08-25 20:26:52.151 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:26:52.201 [info] > git rev-parse --show-toplevel [32ms]
+2025-08-25 20:26:52.201 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:26:52.246 [info] > git rev-parse --show-toplevel [8ms]
+2025-08-25 20:26:52.246 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:26:52.283 [info] > git rev-parse --show-toplevel [26ms]
+2025-08-25 20:26:52.283 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:26:52.285 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-08-25 20:26:52.307 [info] > git rev-parse --show-toplevel [6ms]
+2025-08-25 20:26:52.307 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:26:52.327 [info] > git rev-parse --show-toplevel [6ms]
+2025-08-25 20:26:52.328 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:29:20.702 [info] > git rev-parse --show-toplevel [5ms]
+2025-08-25 20:29:20.722 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:29:50.632 [info] > git rev-parse --show-toplevel [13ms]
+2025-08-25 20:29:50.632 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 20:30:04.668 [info] > git rev-parse --show-toplevel [10ms]
+2025-08-25 20:30:04.668 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 21:16:26.159 [info] > git rev-parse --show-toplevel [7ms]
+2025-08-25 21:16:26.173 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-25 21:29:39.922 [info] > git rev-parse --show-toplevel [2ms]
+2025-08-25 21:29:39.932 [info] > git rev-parse --git-dir --git-common-dir [3ms]
+2025-08-25 21:29:39.953 [info] [Model][openRepository] Opened repository (path): /home/student_04_1dbc83b18beb
+2025-08-25 21:29:39.954 [info] [Model][openRepository] Opened repository (real path): /home/student_04_1dbc83b18beb
+2025-08-25 21:29:39.974 [info] [Git][getRemotes] No remotes found in the git config file
+2025-08-25 21:29:39.975 [info] > git config --get commit.template [10ms]
+2025-08-25 21:29:39.976 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2025-08-25 21:29:39.976 [warning] [Git][getBranch] No such branch: master
+2025-08-25 21:29:40.000 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2025-08-25 21:29:43.632 [info] > git status -z -uall [3649ms] (cancelled)
+2025-08-25 21:29:43.633 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3186ms]
+2025-08-25 21:29:43.633 [warning] [Git][getBranch] No such branch: master
+2025-08-25 21:29:43.634 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2025-08-25 21:29:43.723 [info] > git config --get commit.template [110ms]
+2025-08-25 21:29:43.735 [info] [Git][getRemotes] No remotes found in the git config file
+2025-08-25 21:29:43.736 [info] > git check-ignore -v -z --stdin [20ms]
+2025-08-25 21:29:43.739 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2025-08-25 21:29:43.739 [warning] [Git][getBranch] No such branch: master
+2025-08-25 21:29:43.769 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-08-25 21:29:43.870 [info] > git status -z -uall [117ms] (cancelled)
+2025-08-25 21:29:45.864 [info] > git show --textconv :adk_multiagent_systems/workflow_agents/agent.py [61ms]
+2025-08-25 21:29:45.865 [info] > git ls-files --stage -- adk_multiagent_systems/workflow_agents/agent.py [55ms]
+2025-08-25 21:29:45.895 [info] > git hash-object -t tree /dev/null [16ms]
+2025-08-25 21:29:45.895 [warning] [GitFileSystemProvider][stat] File not found - git:/home/student_04_1dbc83b18beb/adk_multiagent_systems/workflow_agents/agent.py.git?%7B%22path%22%3A%22%2Fhome%2Fstudent_04_1dbc83b18beb%2Fadk_multiagent_systems%2Fworkflow_agents%2Fagent.py%22%2C%22ref%22%3A%22%22%7D
+2025-08-25 21:29:45.912 [info] > git hash-object -t tree /dev/null [19ms]
+2025-08-25 21:29:45.913 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/student_04_1dbc83b18beb/adk_multiagent_systems/workflow_agents/agent.py.git?%7B%22path%22%3A%22%2Fhome%2Fstudent_04_1dbc83b18beb%2Fadk_multiagent_systems%2Fworkflow_agents%2Fagent.py%22%2C%22ref%22%3A%22%22%7D
