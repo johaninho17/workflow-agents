@@ -50,3 +50,4 @@
     at c.updateExperimentationData (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/webpack:/gemini_code_assist/src/packages/experimentation/gemini_experiment_service.ts:46:35)
 2025-08-25 21:29:40.416 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000
 2025-08-25 21:29:44.005 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000
+2025-08-25 21:35:53.693 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
